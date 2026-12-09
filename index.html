@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MOEFIGURES: tienda online de figuras coleccionables de anime importadas de Japón. Hatsune Miku, Super Sonico, Junji Ito y más.">
+    <meta name="keywords" content="figuras anime, coleccionables, Japón, Miku, Super Sonico, Tomie, tienda anime">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sixtyfour&family=VT323&display=swap" rel="stylesheet">
+    <title>MOEFIGURES | Figuras de Anime de Japón</title>
+</head>
+<body>
+
+    <header id="inicio">
+        <nav aria-label="Navegación principal">
+            <ul class="nav">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#resenas">Reseñas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li>
+                    <a href="#carrito" class="nav-carrito">
+                        Carrito (<span id="cart-count">0</span>)
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="body" aria-label="Banner principal de MOEFIGURES"></section>
+
+    <main class="main">
+        <section class="intro">
+            <h1 class="logo-wrapper">
+                <img src="images/logo.png" alt="MOEFIGURES" class="logo-principal">
+            </h1>
+            <h2 class="subtitulo">Japón a un click</h2>
+            <p class="texto intro-texto">
+                Tu tienda especializada en <strong>figuras coleccionables</strong> traídas directamente desde Japón.
+                Ediciones limitadas, colaboraciones exclusivas y envíos seguros a todo el país.
+            </p>
+        </section>
+
+        <!-- SECCIÓN PRODUCTOS (Flexbox) -->
+        <section id="productos" class="seccion">
+            <h2 class="title">Destacados</h2>
+            <div class="container">
+                <article class="box">
+                    <img src="images/miku_gloomy.jpeg" alt="Figura coleccionable de Hatsune Miku colaboración con Gloomy Bear" class="foto">
+                    <div class="box-header">
+                        <h3 class="box-title">Miku Hatsune x Gloomy Bear</h3>
+                        <div class="precio">
+                            <p class="precio-texto">$75</p>
+                        </div>
+                    </div>
+                    <p class="texto">Edición especial que combina a Hatsune Miku con el estilo icónico de Gloomy Bear. Incluye base transparente.</p>
+                    <button type="button" class="btn-agregar" data-id="local-1" data-title="Miku Hatsune x Gloomy Bear" data-price="75" data-image="images/miku_gloomy.jpeg">
+                        Agregar al carrito
+                    </button>
+                </article>
+
+                <article class="box">
+                    <img src="images/sonico_racing2.jpeg" alt="Figura de Super Sonico con traje de piloto de carreras" class="foto">
+                    <div class="box-header">
+                        <h3 class="box-title">Sonico Racing</h3>
+                        <div class="precio">
+                            <p class="precio-texto">$125</p>
+                        </div>
+                    </div>
+                    <p class="texto">Super Sonico en traje de piloto de la línea TENITOL de FURYU, con colores renovados y pedestal esculpido.</p>
+                    <button type="button" class="btn-agregar" data-id="local-2" data-title="Sonico Racing" data-price="125" data-image="images/sonico_racing2.jpeg">
+                        Agregar al carrito
+                    </button>
+                </article>
+
+                <article class="box">
+                    <img src="images/tomie_hellokitty.jpg" alt="Figura de Tomie de Junji Ito en colaboración con Hello Kitty" class="foto">
+                    <div class="box-header">
+                        <h3 class="box-title">Tomie x Hello Kitty</h3>
+                        <div class="precio">
+                            <p class="precio-texto">$65</p>
+                        </div>
+                    </div>
+                    <p class="texto">Colaboración entre el maestro del terror Junji Ito y Hello Kitty. Captura el encanto inquietante de Tomie.</p>
+                    <button type="button" class="btn-agregar" data-id="local-3" data-title="Tomie x Hello Kitty" data-price="65" data-image="images/tomie_hellokitty.jpg">
+                        Agregar al carrito
+                    </button>
+                </article>
+            </div>
+
+            <!-- Contenedor para los productos traídos con Fetch API -->
+            <h2 class="title">Catálogo Online</h2>
+            <div id="api-productos" class="container">
+                <p class="texto">Cargando productos del catálogo...</p>
+            </div>
+        </section>
+
+        <!-- SECCIÓN CARRITO DE COMPRAS -->
+        <section id="carrito" class="seccion carrito-seccion">
+            <h2 class="title">Tu Carrito</h2>
+            <div id="cart-items" class="cart-items">
+                <p class="texto">Tu carrito está vacío.</p>
+            </div>
+            <div class="cart-summary">
+                <p class="box-title">Total: $<span id="cart-total">0.00</span></p>
+                <button type="button" id="vaciar-carrito" class="btn-secundario">Vaciar carrito</button>
+            </div>
+        </section>
+
+        <!-- SECCIÓN RESEÑAS (CSS Grid) -->
+        <section id="resenas" class="seccion">
+            <h2 class="title">Reseñas</h2>
+            <div class="resenas-grid">
+                <article class="resena-card">
+                    <h3 class="box-title">Camila R.</h3>
+                    <p class="texto">"Llegó la figura de Miku súper bien embalada y en perfecto estado. ¡Volvería a comprar sin dudar!"</p>
+                </article>
+                <article class="resena-card">
+                    <h3 class="box-title">Lucas M.</h3>
+                    <p class="texto">"La calidad de la Sonico Racing es increíble, 100% original y el envío fue rapidísimo."</p>
+                </article>
+                <article class="resena-card">
+                    <h3 class="box-title">Sofía G.</h3>
+                    <p class="texto">"Busqué la colaboración de Tomie x Hello Kitty por todos lados y acá la conseguí al mejor precio."</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- SECCIÓN CONTACTO (Formspree + Media Queries) -->
+        <section id="contacto" class="seccion">
+            <h2 class="title">Contacto</h2>
+            <form id="contact-form" class="contact-form" action="https://formspree.io/f/mbgydoge" method="POST" novalidate>
+                <div class="form-group">
+                    <label for="nombre" class="texto">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email" class="texto">Correo electrónico</label>
+                    <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje" class="texto">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribí tu consulta..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-agregar">Enviar mensaje</button>
+                <p id="form-status" class="texto" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p class="texto">&copy; 2026 MOEFIGURES. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
