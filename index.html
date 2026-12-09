@@ -128,31 +128,42 @@
             </div>
         </section>
 
-        <!-- SECCIÓN CONTACTO (Formspree + Media Queries) -->
+<!-- SECCIÓN CONTACTO (Mapa + Formspree) -->
         <section id="contacto" class="seccion">
             <h2 class="title">Contacto</h2>
-            <form id="contact-form" class="contact-form" action="https://formspree.io/f/mbgydoge" method="POST" novalidate>
-                <div class="form-group">
-                    <label for="nombre" class="texto">Nombre</label>
-                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+            <div class="contacto-container">
+                <div class="mapa-container">
+                    <iframe
+                        src="https://maps.google.com/maps?q=FADU%20UBA%20Ciudad%20Universitaria%20Buenos%20Aires&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                        title="Ubicación de FADU UBA en Google Maps"
+                        loading="lazy"
+                        allowfullscreen
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
                 </div>
 
-                <div class="form-group">
-                    <label for="email" class="texto">Correo electrónico</label>
-                    <input type="email" id="email" name="email" placeholder="tu@email.com" required>
-                </div>
+                <form id="contact-form" class="contact-form" action="https://formspree.io/f/mbgydoge" method="POST" novalidate>
+                    <div class="form-group">
+                        <label for="nombre" class="texto">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                    </div>
 
-                <div class="form-group">
-                    <label for="mensaje" class="texto">Mensaje</label>
-                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribí tu consulta..." required></textarea>
-                </div>
+                    <div class="form-group">
+                        <label for="email" class="texto">Correo electrónico</label>
+                        <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                    </div>
 
-                <button type="submit" class="btn-agregar">Enviar mensaje</button>
-                <p id="form-status" class="texto" aria-live="polite"></p>
-            </form>
+                    <div class="form-group">
+                        <label for="mensaje" class="texto">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribí tu consulta..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-agregar">Enviar mensaje</button>
+                    <p id="form-status" class="texto" aria-live="polite"></p>
+                </form>
+            </div>
         </section>
-    </main>
-
+</main>
     <footer class="footer">
         <p class="texto">&copy; 2026 MOEFIGURES. Todos los derechos reservados.</p>
     </footer>

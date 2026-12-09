@@ -386,6 +386,39 @@ header {
   border-color: #000;
 }
 
+/* --- SECCIÓN CONTACTO EN DOS COLUMNAS --- */
+.contacto-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: stretch;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.mapa-container {
+  background-color: #f7f4f4;
+  border-radius: 10px;
+  border: 1px solid #858484;
+  box-shadow: 3px 3px 1px rgba(5, 5, 5, 0.815);
+  overflow: hidden;
+  min-height: 380px;
+}
+
+.mapa-container iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 380px;
+  border: 0;
+  display: block;
+}
+
+.contacto-container .contact-form {
+  max-width: none;
+  width: 100%;
+  margin: 0;
+}
+
 /* --- FOOTER --- */
 .footer {
   background-color: #f7f4f4;
@@ -407,7 +440,16 @@ header {
     gap: 10px;
   }
 
-  @media (max-width: 768px) {
+  .contacto-container {
+    grid-template-columns: 1fr;
+  }
+
+  .mapa-container,
+  .mapa-container iframe {
+    min-height: 280px;
+  }
+}
+
   .body {
     height: 360px;
     min-height: 0;
@@ -421,7 +463,6 @@ header {
     max-width: 95%;
   }
 
-}
   .title {
     font-size: 18px;
   }
@@ -435,5 +476,3 @@ header {
     flex-direction: column;
     align-items: flex-start;
   }
-
-    }
