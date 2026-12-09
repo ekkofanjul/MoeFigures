@@ -25,16 +25,20 @@ header {
 .nav {
   list-style: none;
   background-color: #FFF4F7;
-  padding: 16px 24px;
+  padding: 0;
   margin: 0;
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-evenly;
   align-items: center;
-  gap: 15px;
   box-shadow: 3px 3px 1px rgba(5, 5, 5, 0.815);
   border: 1px solid #858484;
   border-radius: 1000px;
+  overflow: hidden;
+}
+
+.nav li {
+  flex: 1 1 auto;
+  display: flex;
 }
 
 .nav a {
@@ -42,16 +46,26 @@ header {
   font-size: 24px;
   color: #333;
   text-decoration: none;
-  padding: 4px 10px;
-  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 16px 20px;
+  border-radius: 1000px;
+  white-space: nowrap;
   transition: background-color 0.2s, color 0.2s;
 }
 
-.nav a:hover,
+.nav a:hover {
+  background-color: #ff85b3;
+  color: #ffffff;
+}
+
 .nav a:focus-visible {
   background-color: #ff85b3;
   color: #ffffff;
   outline: 2px solid #000;
+  outline-offset: -2px;
 }
 
 .nav-carrito {
