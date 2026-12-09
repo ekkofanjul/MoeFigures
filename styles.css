@@ -111,6 +111,12 @@ header {
   text-align: center;
 }
 
+.texto.intro-texto {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+
 .seccion {
   margin: 60px 0;
 }
