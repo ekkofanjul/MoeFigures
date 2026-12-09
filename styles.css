@@ -407,20 +407,20 @@ header {
     gap: 10px;
   }
 
+  @media (max-width: 768px) {
   .body {
-    height: 60vh;
-    min-height: 400px;
-    background-size: cover;
-    background-position: center top;
+    height: 360px;
+    min-height: 0;
   }
 
-.logo-wrapper {
-    margin: 10px auto 1px;
+  .logo-wrapper {
+    margin: -170px auto -25px;
   }
 
   .logo-principal {
     max-width: 95%;
   }
+
 }
   .title {
     font-size: 18px;
